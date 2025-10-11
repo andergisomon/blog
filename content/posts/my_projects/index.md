@@ -9,7 +9,7 @@ This post details some of my current ongoing projects.
 
 ## Major projects
 
-### <span style="color: green;">[Active]</span> Pimato font project - Taarau
+### <span style="color: orange;">[Paused]</span> Pimato font project - Taarau
 Pimato is a constructed writing system I worked on for 7 years. I've been planning to make a font 3 years ago but only got around doing it 2 months ago.
 
 [Taarau](https://github.com/andergisomon/taarau) is the name of the first font for Pimato, it comes from the word *arau* which means to rush. I've been intending to rush the development of the font as I believed as long as it looks close enough to my vision, it doesn't matter. But as the weeks ago by I can't help but scrutinize its tiny details. Professional fonts typically take 2 years to develop, I'm hoping that this font won't be a professional one because I need to start making materials with it.
@@ -20,6 +20,8 @@ Pimato is a constructed writing system I worked on for 7 years. I've been planni
 
 > **Update 3** (11 August 2025): The [repo](https://github.com/andergisomon/taarau) has been up since May 11, 2025.
 
+> **Update 4** (11 October 2025): This project is maintained, but current issues will not be addressed until I'm free, which might be several months.
+
 
 ### <span style="color: red;">[Abandoned]</span> Kayan TTS/ASR transfer learning from related Apo-Duat language model
 I've been wanting to finetune a pretrained Apo-Duat language model from Meta's MMS suite of [ASR/TTS models](https://github.com/facebookresearch/fairseq/tree/main/examples/mms "Title") for a year now but have never found the time to do it. This semester break I intend on actually working on it. More specifically, I want to see if it's possible to reduce the compute requirements by repurposing the Penan (`pez`) or Lundayeh (`lnd`) weights.
@@ -28,7 +30,7 @@ I've been wanting to finetune a pretrained Apo-Duat language model from Meta's M
 
 ## Planned Projects
 This section lists projects that have some level of planning, but not enough material work has been put into realizing them yet.
-
+https://github.com/andergisomon/blog.git
 ### Soft PLC Platform - Taob
 This is meant to be a rewrite and spiritual continuation of [Gipop](https://github.com/andergisomon/gipop), a hastily made proof-of-concept soft PLC following the example of the control platform developed by [QiTech GmbH](https://github.com/qitechgmbh/control), generously made open source by Philipp Schmechel.
 
@@ -59,14 +61,20 @@ As to why I put ST support last, well it's because RuSTy is still too early in i
 
 The first two goals are crucial features in industrial automation.
 
+> **Update** _(11 Oct 2025)_:
+I might implement this partially, especially the hot reloading part for my capstone team project on robotics. But fully in Rust. I'm starting to get my mind changed on Zig. I still like the language, don't get me wrong; but the more I write Rust, the more I appreciate the static analysis guarantees that comes out of the box with the compiler.
+
 **Notes to self:**
 
 Maybe fork [gdbgui](https://www.gdbgui.com/)? It claims Rust support. `gdbui` uses [pygdbmi](https://cs01.github.io/pygdbmi/) to interface with `gdb`. Maybe just use that and roll our web UI from scratch? [NiceGUI](https://nicegui.io/) would be nice for that. Thanks to [jeffective](https://github.com/jeffective) for bringing it to my attention.
 
-### Zig Firmware Rewrite for the Cytron IRIV IO
+### Struck down: ~~Zig Firmware Rewrite for the Cytron IRIV IO~~
 The default firmware from Cytron relies on MicroPython. Will be interesting to see if there's gonna be any performance improvements with rewriting the whole stack in Zig + C.
 
 I also want to see how far I can get with hacking OPC UA PubSub to do firm real-time, with careful programming of the PLC and the RP2350A inside the IRIV IO, treating it like EtherCAT with its own reserved NIC on the PLC.
+
+> **Update** _(11 Oct 2025)_:
+Was thinking of using Zenoh with Embassy, but the main implementation is tightly POSIX-dependent whereas zenoh-pico seems to be built around freeRTOS. Easiest way to go here is to just embrace freeRTOS (hence plain C). So this project will be too much work for too little fun.
 
 ### Mixing Zig and Rust in Embedded
 This came to mind after discovering the [embedded-graphics](https://github.com/embedded-graphics/embedded-graphics) crate, which to my surprise was started and maintained by the same guy behind [EtherCrab](https://github.com/ethercrab-rs/ethercrab), James Waples.
@@ -82,4 +90,4 @@ The dummy driver should probably just be a small module that wraps C data struct
 * SH1106 OLED
 
 
-*Last updated 15 August 2025*
+*Last updated 11 October 2025*
