@@ -1,7 +1,7 @@
 +++
 title = 'One of those cool course projects'
 date = 2024-08-05T17:33:06+08:00
-draft = false
+draft = true
 +++
 
 I'm writing this after my last paper for my second semester of my second year. Recently, just a week ago on Friday we submitted our course project for EFB2073 - Microprocessor and Computer Architecture. It was a fun course although I'm not sure how well I did on the tests. Semester results would be out a month from now. Anyways it was one of those courses that really did push me to learn and discover more.
