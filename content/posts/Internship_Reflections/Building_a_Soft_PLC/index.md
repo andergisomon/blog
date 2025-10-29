@@ -2,6 +2,7 @@
 title = 'How I built a PLC for my internship project: or how it made me love open source even more'
 date = 2025-08-06T09:14:52+08:00
 draft = false
+weight = 10
 +++
 
 <center>

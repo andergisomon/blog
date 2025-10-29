@@ -2,6 +2,7 @@
 title = 'Becoming Champion of ExxonMobil DataWorks 2024'
 date = 2024-10-17T19:47:06+08:00
 draft = false
+weight = 28
 +++
 
 <center>

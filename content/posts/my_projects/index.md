@@ -1,8 +1,8 @@
 +++
 title = 'My projects'
-date = 2024-07-30T13:44:00+08:00
-lastmod = 2025-08-14T10:54:04+08:00
+date = 2025-10-11T17:10:47+08:00
 draft = false
+weight = 25
 +++
 
 This post details some of my current ongoing projects.
@@ -90,4 +90,5 @@ The dummy driver should probably just be a small module that wraps C data struct
 * SH1106 OLED
 
 
-*Last updated 11 October 2025*
+*Last updated 11 October 2025*\
+*Originally published 30 July 2024*

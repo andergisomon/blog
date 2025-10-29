@@ -2,6 +2,7 @@
 title = 'Becoming 2nd Runner-up of VHack 2025'
 date = 2025-04-27T10:47:14+08:00
 draft = false
+weight = 26
 +++
 
 <center>
