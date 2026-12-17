@@ -1,6 +1,6 @@
 +++
 title = 'My projects'
-date = 2025-10-11T17:10:47+08:00
+date = 2026-12-17T22:11:39+08:00
 draft = false
 weight = 25
 +++
@@ -22,6 +22,7 @@ Pimato is a constructed writing system I worked on for 7 years. I've been planni
 
 > **Update 4** (11 October 2025): This project is maintained, but current issues will not be addressed until I'm free, which might be several months.
 
+> **Update 5** (17 December 2026): Since the last update on this blog there were major improvements done, mostly due to gen AI becoming proficient in scripting FontForge. However while this project is still being maintained, work on it will be intermittent.
 
 ### <span style="color: red;">[Abandoned]</span> Kayan TTS/ASR transfer learning from related Apo-Duat language model
 I've been wanting to finetune a pretrained Apo-Duat language model from Meta's MMS suite of [ASR/TTS models](https://github.com/facebookresearch/fairseq/tree/main/examples/mms "Title") for a year now but have never found the time to do it. This semester break I intend on actually working on it. More specifically, I want to see if it's possible to reduce the compute requirements by repurposing the Penan (`pez`) or Lundayeh (`lnd`) weights.
@@ -31,7 +32,7 @@ I've been wanting to finetune a pretrained Apo-Duat language model from Meta's M
 ## Planned Projects
 This section lists projects that have some level of planning, but not enough material work has been put into realizing them yet.
 https://github.com/andergisomon/blog.git
-### Soft PLC Platform - Taob
+### <span style="color: red;">[Abandoned]</span> Soft PLC Platform - Taob
 This is meant to be a rewrite and spiritual continuation of [Gipop](https://github.com/andergisomon/gipop), a hastily made proof-of-concept soft PLC following the example of the control platform developed by [QiTech GmbH](https://github.com/qitechgmbh/control), generously made open source by Philipp Schmechel.
 
 CODESYS, OpenPLC, and Beremiz are the only available soft PLC platforms out there. CODESYS has gained significant foothold in industry. OpenPLC is still a huge WIP, and Beremiz is unmaintained.
@@ -76,7 +77,10 @@ I also want to see how far I can get with hacking OPC UA PubSub to do firm real-
 > **Update** _(11 Oct 2025)_:
 Was thinking of using Zenoh with Embassy, but the main implementation is tightly POSIX-dependent whereas zenoh-pico seems to be built around freeRTOS. Easiest way to go here is to just embrace freeRTOS (hence plain C). So this project will be too much work for too little fun.
 
-### Mixing Zig and Rust in Embedded
+> **Update** _(17 Dec 2026)_:
+This planned project is abandoned due to having switched by energy into more serious projects in stealth.
+
+### <span style="color: red;">[Abandoned]</span> Mixing Zig and Rust in Embedded
 This came to mind after discovering the [embedded-graphics](https://github.com/embedded-graphics/embedded-graphics) crate, which to my surprise was started and maintained by the same guy behind [EtherCrab](https://github.com/ethercrab-rs/ethercrab), James Waples.
 
 I've got some ideas on how to make it work: The binary that will be flashed will be built with Zig (using [MicroZig](https://github.com/ZigEmbeddedGroup/microzig)), so the `app_main()` loop would be within the Zig program. Presumably I won't bother with the Espressif Second Stage Bootloader and Partition Table, given that by default MicroZig will just install out the direct boot image which can be flashed directly with `esptool.py`.
@@ -89,6 +93,8 @@ The dummy driver should probably just be a small module that wraps C data struct
 * esp32c3 devboard
 * SH1106 OLED
 
+> **Update** _(17 Dec 2026)_:
+This planned project is abandoned due to having switched by energy into more serious projects in stealth.
 
-*Last updated 11 October 2025*\
+*Last updated 17 December 2026*\
 *Originally published 30 July 2024*
